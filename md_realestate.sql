@@ -24,6 +24,9 @@ CREATE TABLE IF NOT EXISTS `md_realestate_properties` (
     `chest_x` FLOAT DEFAULT NULL,
     `chest_y` FLOAT DEFAULT NULL,
     `chest_z` FLOAT DEFAULT NULL,
+    `exit_x` FLOAT DEFAULT NULL,
+    `exit_y` FLOAT DEFAULT NULL,
+    `exit_z` FLOAT DEFAULT NULL,
     `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
